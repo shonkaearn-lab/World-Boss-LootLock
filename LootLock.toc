@@ -1,0 +1,9 @@
+## Interface: 11200
+## Title: LootLock
+## Notes: World boss loot lockout tracker — adds a panel to TurtleCalendar
+## Author: You
+## Version: 1.0
+## Dependencies: TurtleCalendar
+## SavedVariables: LootLock_Data
+
+LootLock.lua

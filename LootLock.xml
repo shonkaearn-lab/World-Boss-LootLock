@@ -1,0 +1,95 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/">
+
+    <Frame name="LootLockFrame" parent="UIParent" frameStrata="MEDIUM" toplevel="true" movable="true" enableMouse="true" hidden="true">
+        <Size>
+            <AbsDimension x="230" y="278"/>
+        </Size>
+        <Anchors>
+            <Anchor point="CENTER">
+                <Offset><AbsDimension x="0" y="100"/></Offset>
+            </Anchor>
+        </Anchors>
+        <Backdrop bgFile="Interface\Tooltips\UI-Tooltip-Background"
+                  edgeFile="Interface\Tooltips\UI-Tooltip-Border"
+                  tile="true">
+            <EdgeSize><AbsValue val="12"/></EdgeSize>
+            <TileSize><AbsValue val="12"/></TileSize>
+            <BackgroundInsets>
+                <AbsInset left="3" right="3" top="3" bottom="3"/>
+            </BackgroundInsets>
+        </Backdrop>
+
+        <Layers>
+            <Layer level="OVERLAY">
+
+                <!-- Title -->
+                <FontString name="LootLockTitle" inherits="GameFontNormalLarge" text="|cff6ab4ffLoot|r|cffffcc00Lock|r">
+                    <Anchors>
+                        <Anchor point="TOP" relativePoint="TOP">
+                            <Offset><AbsDimension x="0" y="-10"/></Offset>
+                        </Anchor>
+                    </Anchors>
+                </FontString>
+
+                <!-- Countdown -->
+                <FontString name="LootLockCountdown" inherits="GameFontHighlightSmall" text="reset in ...">
+                    <Anchors>
+                        <Anchor point="TOP" relativeTo="LootLockTitle" relativePoint="BOTTOM">
+                            <Offset><AbsDimension x="0" y="-4"/></Offset>
+                        </Anchor>
+                    </Anchors>
+                </FontString>
+
+                <!-- Boss name labels (left) -->
+                <FontString name="LootLockBoss1"  inherits="GameFontHighlightSmall" text="Azuregos">          <Anchors><Anchor point="TOPLEFT"  relativePoint="TOPLEFT" ><Offset><AbsDimension x="14" y="-56"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockBoss2"  inherits="GameFontHighlightSmall" text="Dark Reaver">       <Anchors><Anchor point="TOPLEFT"  relativePoint="TOPLEFT" ><Offset><AbsDimension x="14" y="-76"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockBoss3"  inherits="GameFontHighlightSmall" text="Nerubian Overseer"> <Anchors><Anchor point="TOPLEFT"  relativePoint="TOPLEFT" ><Offset><AbsDimension x="14" y="-96"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockBoss4"  inherits="GameFontHighlightSmall" text="Concavius">         <Anchors><Anchor point="TOPLEFT"  relativePoint="TOPLEFT" ><Offset><AbsDimension x="14" y="-116"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockBoss5"  inherits="GameFontHighlightSmall" text="Ostarius">          <Anchors><Anchor point="TOPLEFT"  relativePoint="TOPLEFT" ><Offset><AbsDimension x="14" y="-136"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockBoss6"  inherits="GameFontHighlightSmall" text="Kazzak">            <Anchors><Anchor point="TOPLEFT"  relativePoint="TOPLEFT" ><Offset><AbsDimension x="14" y="-156"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockBoss7"  inherits="GameFontHighlightSmall" text="Ysondre">           <Anchors><Anchor point="TOPLEFT"  relativePoint="TOPLEFT" ><Offset><AbsDimension x="14" y="-176"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockBoss8"  inherits="GameFontHighlightSmall" text="Taerar">            <Anchors><Anchor point="TOPLEFT"  relativePoint="TOPLEFT" ><Offset><AbsDimension x="14" y="-196"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockBoss9"  inherits="GameFontHighlightSmall" text="Emeriss">           <Anchors><Anchor point="TOPLEFT"  relativePoint="TOPLEFT" ><Offset><AbsDimension x="14" y="-216"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockBoss10" inherits="GameFontHighlightSmall" text="Lethon">            <Anchors><Anchor point="TOPLEFT"  relativePoint="TOPLEFT" ><Offset><AbsDimension x="14" y="-236"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockBoss11" inherits="GameFontHighlightSmall" text="Moo">               <Anchors><Anchor point="TOPLEFT"  relativePoint="TOPLEFT" ><Offset><AbsDimension x="14" y="-256"/></Offset></Anchor></Anchors></FontString>
+
+                <!-- Status labels (right) -->
+                <FontString name="LootLockStatus1"  inherits="GameFontHighlightSmall" text=""><Anchors><Anchor point="TOPRIGHT" relativePoint="TOPRIGHT"><Offset><AbsDimension x="-14" y="-56"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockStatus2"  inherits="GameFontHighlightSmall" text=""><Anchors><Anchor point="TOPRIGHT" relativePoint="TOPRIGHT"><Offset><AbsDimension x="-14" y="-76"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockStatus3"  inherits="GameFontHighlightSmall" text=""><Anchors><Anchor point="TOPRIGHT" relativePoint="TOPRIGHT"><Offset><AbsDimension x="-14" y="-96"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockStatus4"  inherits="GameFontHighlightSmall" text=""><Anchors><Anchor point="TOPRIGHT" relativePoint="TOPRIGHT"><Offset><AbsDimension x="-14" y="-116"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockStatus5"  inherits="GameFontHighlightSmall" text=""><Anchors><Anchor point="TOPRIGHT" relativePoint="TOPRIGHT"><Offset><AbsDimension x="-14" y="-136"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockStatus6"  inherits="GameFontHighlightSmall" text=""><Anchors><Anchor point="TOPRIGHT" relativePoint="TOPRIGHT"><Offset><AbsDimension x="-14" y="-156"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockStatus7"  inherits="GameFontHighlightSmall" text=""><Anchors><Anchor point="TOPRIGHT" relativePoint="TOPRIGHT"><Offset><AbsDimension x="-14" y="-176"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockStatus8"  inherits="GameFontHighlightSmall" text=""><Anchors><Anchor point="TOPRIGHT" relativePoint="TOPRIGHT"><Offset><AbsDimension x="-14" y="-196"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockStatus9"  inherits="GameFontHighlightSmall" text=""><Anchors><Anchor point="TOPRIGHT" relativePoint="TOPRIGHT"><Offset><AbsDimension x="-14" y="-216"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockStatus10" inherits="GameFontHighlightSmall" text=""><Anchors><Anchor point="TOPRIGHT" relativePoint="TOPRIGHT"><Offset><AbsDimension x="-14" y="-236"/></Offset></Anchor></Anchors></FontString>
+                <FontString name="LootLockStatus11" inherits="GameFontHighlightSmall" text=""><Anchors><Anchor point="TOPRIGHT" relativePoint="TOPRIGHT"><Offset><AbsDimension x="-14" y="-256"/></Offset></Anchor></Anchors></FontString>
+
+            </Layer>
+        </Layers>
+
+        <Frames>
+            <Button name="LootLockCloseButton" inherits="UIPanelCloseButton">
+                <Anchors>
+                    <Anchor point="TOPRIGHT">
+                        <Offset><AbsDimension x="-2" y="-2"/></Offset>
+                    </Anchor>
+                </Anchors>
+                <Scripts>
+                    <OnClick>LootLockFrame:Hide()</OnClick>
+                </Scripts>
+            </Button>
+        </Frames>
+
+        <Scripts>
+            <OnLoad>LootLock_OnLoad()</OnLoad>
+            <OnEvent>LootLock_OnEvent(event)</OnEvent>
+            <OnUpdate>LootLock_OnUpdate(arg1)</OnUpdate>
+            <OnDragStart>this:StartMoving()</OnDragStart>
+            <OnDragStop>this:StopMovingOrSizing()</OnDragStop>
+            <OnShow>LootLock_RefreshUI()</OnShow>
+        </Scripts>
+    </Frame>
+
+</Ui>
